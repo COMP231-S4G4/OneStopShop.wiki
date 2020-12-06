@@ -39,11 +39,11 @@ Use the below information to make note of the values for your installation envir
 ## Roles, Features, and Packages
 ### Roles
 The following server roles must be enabled on the operating system prior to installation of the software:
-•	Web Server (IIS)
-•	AWS Account
-•	Stripe Account Admin
+* Web Server (IIS)
+* AWS Account
+* Stripe Account Admin
 ### Packages
 The following software packages must be installed on the operating system prior to installation of the software:
-•	Microsoft ASP.NET Framework 4.7 Standalone Installer (see REF-1)
-•	Microsoft Visual Studio AWS Toolkit(see REF-5)
-•	Stripe.Net Package from Microsoft Visual Studio Nuget Packages(see REF-6)
+* Microsoft ASP.NET Framework 4.7 Standalone Installer (see REF-1)
+* Microsoft Visual Studio AWS Toolkit(see REF-5)
+* Stripe.Net Package from Microsoft Visual Studio Nuget Packages(see REF-6)
