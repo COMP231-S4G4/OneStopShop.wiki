@@ -42,6 +42,7 @@ The following server roles must be enabled on the operating system prior to inst
 * Web Server (IIS)
 * AWS Account
 * Stripe Account Admin
+* Microsoft Azure Account
 ### Packages
 The following software packages must be installed on the operating system prior to installation of the software:
 * Microsoft ASP.NET Framework 4.7 Standalone Installer (see REF-1)
